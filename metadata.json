@@ -1,0 +1,5 @@
+{
+  "name": "Telecom Site Contract Manager",
+  "description": "An enterprise-grade application for calculating and visualizing telecommunication site rental contracts with complex payment structures and partial periods.",
+  "requestFramePermissions": []
+}
